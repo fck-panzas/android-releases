@@ -1,5 +1,5 @@
 # FCK Panzas para Android
 
-[Descargar FCK Panzas 2.0.10](https://raw.githubusercontent.com/fck-panzas/android-releases/main/android-59/FCK-Panzas.apk)
+[Descargar FCK Panzas 2.0.11](https://raw.githubusercontent.com/fck-panzas/android-releases/main/android-60/FCK-Panzas.apk)
 
 Android 6 o posterior. Abre el APK y confirma la instalación. Las próximas actualizaciones se anunciarán dentro de la app.
